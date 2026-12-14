@@ -11,3 +11,5 @@ agent edits.
 ## R3
 
 ## R4
+
+- verification run 2026-12-14: participant loop tested end to end
